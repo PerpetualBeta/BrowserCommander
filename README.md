@@ -22,7 +22,7 @@ brew install --cask perpetualbeta/jorvik/browsercommander
 After installation:
 
 1. Launch Browser Commander — a globe icon appears in the menu bar
-2. Grant Accessibility permission when prompted
+2. Grant the Accessibility permission. Below macOS 27.3 the system prompt appears; on macOS 27.3 and later macOS shows no prompt, so follow the explainer behind **Grant Access** in Settings
 
 ## How It Works
 
@@ -82,7 +82,7 @@ Auto-updates are handled by Sparkle. Use the **Check for Updates…** entry in t
 
 ## Permissions
 
-- **Accessibility** — required for keyboard interception and reading browser UI. macOS will prompt on first use.
+- **Accessibility** — required for keyboard interception and reading browser UI. Below macOS 27.3 the system prompt appears on first use. On macOS 27.3 and later there is no system prompt: **Grant Access** in Settings explains the flow, which is to add Browser Commander under **+ → Recently Requested** and choose **Override System Protections**. A grant of **Choose Apps** does not work and shows as **Limited**.
 - **Automation** (Safari, Chrome and other Chromium browsers): Browser Commander opens a link that you choose in the Link Navigator by telling the browser to load it in the current tab. macOS asks once for each browser.
 
 ## Architecture
